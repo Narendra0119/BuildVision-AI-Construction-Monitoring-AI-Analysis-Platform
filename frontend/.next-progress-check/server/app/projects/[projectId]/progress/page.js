@@ -1,0 +1,13 @@
+var R=require("../../../../chunks/ssr/[turbopack]_runtime.js")("server/app/projects/[projectId]/progress/page.js")
+R.c("server/chunks/ssr/[root-of-the-server]__1fx3kuc0-240r._.js")
+R.c("server/chunks/ssr/node_modules_next_dist_esm_build_templates_app-page_0ooivp-nha5mi.js")
+R.c("server/chunks/ssr/[root-of-the-server]__0qj8-g8ff_jpv._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__02qtcu7ngdjtf._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__1ireqd10pl8it._.js")
+R.c("server/chunks/ssr/node_modules_next_dist_client_components_0wpq8j32_ibz4._.js")
+R.c("server/chunks/ssr/node_modules_next_dist_client_components_builtin_forbidden_0symwr9mbf-fh.js")
+R.c("server/chunks/ssr/node_modules_next_dist_client_components_builtin_unauthorized_0l_sp0xky89qu.js")
+R.c("server/chunks/ssr/node_modules_next_dist_1c5t_vsn6u8fr._.js")
+R.c("server/chunks/ssr/1oeh_server_app_projects_[projectId]_progress_page_actions_1zqrng4vig8fm.js")
+R.m(32783)
+module.exports=R.m(32783).exports

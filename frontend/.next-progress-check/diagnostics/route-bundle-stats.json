@@ -1,0 +1,53 @@
+[
+  {
+    "route": "/",
+    "firstLoadUncompressedJsBytes": 483732,
+    "firstLoadChunkPaths": [
+      ".next-progress-check\\static\\chunks\\3qfy96eoyh-ek.js",
+      ".next-progress-check\\static\\chunks\\3v5ax0d9twrhx.js",
+      ".next-progress-check\\static\\chunks\\310vm2bl3xxpt.js",
+      ".next-progress-check\\static\\chunks\\1wnov70f88xjy.js",
+      ".next-progress-check\\static\\chunks\\39_j1bdzreq0m.js",
+      ".next-progress-check\\static\\chunks\\0c1ad7rcpjghx.js",
+      ".next-progress-check\\static\\chunks\\turbopack-2u1d16houkiyo.js"
+    ]
+  },
+  {
+    "route": "/projects",
+    "firstLoadUncompressedJsBytes": 478264,
+    "firstLoadChunkPaths": [
+      ".next-progress-check\\static\\chunks\\3qfy96eoyh-ek.js",
+      ".next-progress-check\\static\\chunks\\17wcw7wn_eehn.js",
+      ".next-progress-check\\static\\chunks\\310vm2bl3xxpt.js",
+      ".next-progress-check\\static\\chunks\\1wnov70f88xjy.js",
+      ".next-progress-check\\static\\chunks\\39_j1bdzreq0m.js",
+      ".next-progress-check\\static\\chunks\\0c1ad7rcpjghx.js",
+      ".next-progress-check\\static\\chunks\\turbopack-2u1d16houkiyo.js"
+    ]
+  },
+  {
+    "route": "/projects/[projectId]/progress",
+    "firstLoadUncompressedJsBytes": 475679,
+    "firstLoadChunkPaths": [
+      ".next-progress-check\\static\\chunks\\3qfy96eoyh-ek.js",
+      ".next-progress-check\\static\\chunks\\2p_4tc53ckgq6.js",
+      ".next-progress-check\\static\\chunks\\310vm2bl3xxpt.js",
+      ".next-progress-check\\static\\chunks\\1wnov70f88xjy.js",
+      ".next-progress-check\\static\\chunks\\39_j1bdzreq0m.js",
+      ".next-progress-check\\static\\chunks\\0c1ad7rcpjghx.js",
+      ".next-progress-check\\static\\chunks\\turbopack-2u1d16houkiyo.js"
+    ]
+  },
+  {
+    "route": "/_not-found",
+    "firstLoadUncompressedJsBytes": 457184,
+    "firstLoadChunkPaths": [
+      ".next-progress-check\\static\\chunks\\3qfy96eoyh-ek.js",
+      ".next-progress-check\\static\\chunks\\310vm2bl3xxpt.js",
+      ".next-progress-check\\static\\chunks\\1wnov70f88xjy.js",
+      ".next-progress-check\\static\\chunks\\39_j1bdzreq0m.js",
+      ".next-progress-check\\static\\chunks\\0c1ad7rcpjghx.js",
+      ".next-progress-check\\static\\chunks\\turbopack-2u1d16houkiyo.js"
+    ]
+  }
+]
